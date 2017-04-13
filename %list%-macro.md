@@ -22,4 +22,6 @@ The *%list%* macro sets two local variables:
 * **$COUNT** - the total number of elements processed by macro
 * **$CURRENT** - the number of the element is currently processed by the template
 
-![SQL Query to select target tables](images/TargetTableQuery.png)
+|Picture|Text|
+|-------|----|
+|![SQL Query to select target tables](images/TargetTableQuery.png)|bla-bla|
