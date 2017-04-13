@@ -1,1 +1,1 @@
-![](images/TargetTableQuery.png)
+![SQL Query to select target tables](images/TargetTableQuery.png)
