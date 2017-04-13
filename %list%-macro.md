@@ -22,6 +22,9 @@ The *%list%* macro sets two local variables:
 * **$COUNT** - the total number of elements processed by macro
 * **$CURRENT** - the number of the element is currently processed by the template
 
-|Picture|Text|
+### Examples
+-t list.template -e "Activity2" -o "query.out"
+
+|Templates|Elements Tree|
 |-------|----|
-|![SQL Query to select target tables](images/TargetTableQuery.png)|bla-bla|
+|![](images/list_template.png)![](images/elements_base_property_template.png)|![](images/project_browswer.png)|
