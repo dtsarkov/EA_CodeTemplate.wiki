@@ -9,10 +9,11 @@
 **%**
 ***
 where:
-* _**attribute**_ is one of the collection type attributes of the current element e.g. Elements
-* _**template**_ is name of a template file without path and extension.
-* _**parameter 1..9**_ (optional) can be any expression e.g. attribute name, string literal, function call.   
-Parameters can be referenced in the called template as **$1**, **$2**,…,**$9**.
+| Syntax Element | Description |
+| --- | --- |
+|_**attribute**_| The collection type attribute of the current element e.g. Elements.|
+|_**template**_| The name of a template file without path and extension.
+|_**parameter 1..9** (optional)| can be any expression e.g. attribute name, string literal, function call.Parameters can be referenced in the called template as **$1**, **$2**,…,**$9**.|
 * _**separator**_ (optional) is a string literal will be inserted after each execution.    
 **Default** is “\r\n”
 * _**filtering condition**_ (optional) are the same conditions used in the **%if%** statements.   
