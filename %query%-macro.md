@@ -1,1 +1,1 @@
-# %query% macro
+![](images/TargetTableQuery.png)
