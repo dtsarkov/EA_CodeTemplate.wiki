@@ -1,23 +1,21 @@
 ### Purpose
+Iterates through a set of elements that are contained in the element's collection attribute.
 
 ### Syntax
-***
-**%list=**\<_attribute_\> **@template**=\<template\>   
-[**@parameters=**\<_parameter 1_\>[, \<_parameter N_]]   
-[**@separator=**\<_separator_\>]   
-[(\<_filtering condition_\>)]  
-**%**
-***
+___
+**%list=**\<_attribute_\> **@template**=\<template\> [**@parameters=**\<_parameter 1_\>[, \<_parameter N_]] [**@separator=**\<_separator_\>] [(\<_filtering condition_\>)] **%**
+___
 where:
+
 | Syntax Element | Description |
 | --- | --- |
 |_**attribute**_| The collection type attribute of the current element e.g. Elements.|
-|_**template**_| The name of a template file without path and extension.
-|_**parameter 1..9** (optional)| can be any expression e.g. attribute name, string literal, function call.Parameters can be referenced in the called template as **$1**, **$2**,…,**$9**.|
-* _**separator**_ (optional) is a string literal will be inserted after each execution.    
-**Default** is “\r\n”
-* _**filtering condition**_ (optional) are the same conditions used in the **%if%** statements.   
-The element in scope for these conditions is the currently processed element from the collection provided by <attribute>.
+|_**template**_| The name of the template file without path and extension that will be executed for each element from the collection.|
+|_parameter 1..N (optional)| An expression or comma-separated list of expressions that are evaluated and passed to the _**template**_ as parameters. They can be referenced in the called _**template**__ as **$1**, **$2**,…,**$N**.|
+|_separator_ (optional)| The string that will be inserted after each execution.|
+|_filtering condition_ (optional)| An condition expression that will be evaluated for each element from the collection. The element in scope for the condition is the currently processed element.The _**template**_ will be executed only if the condition evaluates to TRUE.|
+
+### Usage Notes
 
 The *%list%* macro sets two local variables:
 
