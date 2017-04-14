@@ -28,3 +28,6 @@ The *%list%* macro sets two local variables:
 |Templates|Elements Tree|
 |-------|----|
 |![](images/list_template.png)![](images/elements_base_property_template.png)|![](images/project_browswer.png)|
+
+_**Output**_
+![](images/list_output.png)
